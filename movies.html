@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Brandon Arroyo">
+  <meta name="description" content="Browse a collection of movies with ratings, genres, and details to help you find something worth watching.">
+  <link rel="icon" href="images/logo.svg">
+  <title>Movies | Cinematrix</title>
+
+  <meta property="og:title" content="Cinematrix">
+  <meta property="og:description" content="Explore movies with ratings, genres, and details to find your next watch.">
+  <meta property="og:image" content="https://brandsharky.github.io/wdd231/final/images/logo.svg">
+  <meta property="og:url" content="https://brandsharky.github.io/wdd231/final/movies.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css">
+
+  <script type="module" src="scripts/movies.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="images/logo.svg" alt="Cinematrix Logo" width="100" height="100">
+      <h1>Cinematrix</h1>
+    </div>
+
+    <button id="ham-btn" class="hamburger" aria-label="Open navigation menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+    </button>
+
+    <nav id="nav-bar" class="navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="current" href="movies.html">Movies</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+        <li><a href="expand.html">Expand</a></li>
+        <li>
+          <button id="toggleLightMode">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-contrast-icon lucide-contrast"><circle cx="12" cy="12" r="10"/><path d="M12 18a6 6 0 0 0 0-12v12z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="page-introduction">
+      <h2>Explore Movies Worth Watching</h2>
+      <p>
+        <span>Browse</span> a collection of films and <span>discover</span> what stands out to you. Each movie includes key <span>details</span> like <span>genre</span>, <span>rating</span>, and release <span>year</span>, with the option to <span>view</span> more <span>information</span>. <span>Use</span> this page to <span>explore</span> different options and <span>find</span> something that <span>fits</span> your <span>mood</span>.
+      </p>
+
+      <img src="images/dark-theatre.webp" alt="Dark movie theatre" loading="lazy" width="1000" height="500">
+    </section>
+
+
+    <section id="movie-filters" class="filter-movies">
+      <button id="movies-all">All</button>
+      <button id="movies-action">Action</button>
+      <button id="movies-adventure">Adventure</button>
+      <button id="movies-animation">Animation</button>
+      <button id="movies-comedy">Comedy</button>
+      <button id="movies-fantasy">Fantasy</button>
+      <button id="movies-scifi">Sci-Fi</button>
+      <button id="movies-sports">Sports</button>
+      <button id="movies-superhero">Superhero</button>
+      <button id="movies-live-action">Live-Action</button>
+      <button id="movies-adelaides-picks">Adelaide's Picks</button>
+    </section>
+
+
+    <section id="movies-grid" class="movie-grid">
+
+    </section>
+  </main>
+
+
+  <footer>
+    <div id="footer-text">
+      <p>&copy; <span id="currentYear"></span> Cinematrix | Created by <span>Brandon Arroyo</span> | Made with <span>love</span> for the movies</p>
+
+      <a href="mailto:basharky@outlook.com">Contact Me</a>
+
+      <p>Last Updated: <span id="lastUpdated"></span></p>
+    </div>
+
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="current-footer-nav" href="movies.html">Movies</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+        <li><a href="expand.html">Expand</a></li>
+      </ul>
+    </nav>
+
+    <iframe width="400" height="250" src="https://www.loom.com/embed/341f15c2d11f44deaf64cdad59a5033b" loading="lazy" allowfullscreen></iframe>
+  </footer>
+</body>
+</html>
