@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 160">
+<svg id="Cinematrix" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 160">
   <!-- Generator: Adobe Illustrator 30.3.0, SVG Export Plug-In . SVG Version: 2.1.3 Build 182)  -->
   <defs>
     <style>
@@ -21,12 +21,18 @@
         fill: url(#linear-gradient2);
       }
     </style>
-    <linearGradient id="linear-gradient" x1="118.94" y1="106.83" x2="168.08" y2="57.69" gradientTransform="translate(0 162) scale(1 -1)" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-gradient" x1="118.94" y1="-58.83" x2="168.08" y2="-9.69" gradientTransform="translate(0 114)" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#64b68d"/>
       <stop offset=".73" stop-color="#111"/>
     </linearGradient>
-    <linearGradient id="linear-gradient1" x1="90.37" y1="111.71" x2="149.57" y2="52.51" xlink:href="#linear-gradient"/>
-    <linearGradient id="linear-gradient2" x1="49.26" y1="122.74" x2="130.48" y2="41.52" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient1" x1="90.38" y1="-63.72" x2="149.58" y2="-4.52" gradientTransform="translate(0 114)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#64b68d"/>
+      <stop offset=".73" stop-color="#111"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient2" x1="49.26" y1="-74.74" x2="130.48" y2="6.49" gradientTransform="translate(0 114)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#64b68d"/>
+      <stop offset=".73" stop-color="#111"/>
+    </linearGradient>
   </defs>
   <path class="st1" d="M151.09,38.18c-6.64,14.72-14.65,28.81-24.57,41.56,9.74,12.88,18,26.79,24.57,41.56l-14.51.65c-7.26-15.27-16.87-29.18-27.57-42.21,11.01-12.64,19.94-26.91,27.31-41.95l14.77.39h0Z"/>
   <path class="st0" d="M128.09,130.97l-15.55.65c-11.16-19.38-25.39-36.89-42.47-51.36,17.42-14.45,31.59-32.32,42.47-52.14.69-.23,13.94-.22,14.64,0,.33.1.82.43.65.91-8.99,19.2-21.51,36.64-36.85,51.23,15.18,14.55,27.99,31.72,37.11,50.71Z"/>
